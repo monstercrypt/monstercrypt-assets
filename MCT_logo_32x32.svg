@@ -1,0 +1,38 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- fundo escuro -->
+  <circle cx="16" cy="16" r="16" fill="#1a1a2e"/>
+  <!-- anel dourado externo -->
+  <circle cx="16" cy="16" r="15" fill="none" stroke="#f6d178" stroke-width="0.8"/>
+  <!-- fundo interno -->
+  <circle cx="16" cy="16" r="13" fill="#16213e"/>
+  <!-- hexágono roxo -->
+  <polygon points="16,3 27,9.5 27,22.5 16,29 5,22.5 5,9.5" fill="#2a1f5e" stroke="#7c3aed" stroke-width="0.8"/>
+  <!-- borda dourada do hex -->
+  <polygon points="16,3 27,9.5 27,22.5 16,29 5,22.5 5,9.5" fill="none" stroke="#f6d178" stroke-width="0.6" opacity="0.6"/>
+  <!-- cristal - face principal -->
+  <polygon points="16,6 22,14 16,26 10,14" fill="#7c3aed"/>
+  <!-- cristal - face esquerda escura -->
+  <polygon points="16,6 10,14 16,26" fill="#4c1d95"/>
+  <!-- cristal - face direita clara -->
+  <polygon points="16,6 22,14 16,26" fill="#a855f7" opacity="0.7"/>
+  <!-- brilho no topo do cristal -->
+  <polygon points="16,6 19,11 16,10.5 13,11" fill="#d8b4fe" opacity="0.7"/>
+  <!-- olho esquerdo -->
+  <ellipse cx="13" cy="15" rx="2.2" ry="1.6" fill="#f6d178"/>
+  <ellipse cx="13" cy="15" rx="1.1" ry="1.1" fill="#1a1a2e"/>
+  <circle cx="13.5" cy="14.5" r="0.5" fill="#ffffff"/>
+  <!-- olho direito -->
+  <ellipse cx="19" cy="15" rx="2.2" ry="1.6" fill="#f6d178"/>
+  <ellipse cx="19" cy="15" rx="1.1" ry="1.1" fill="#1a1a2e"/>
+  <circle cx="19.5" cy="14.5" r="0.5" fill="#ffffff"/>
+  <!-- presas -->
+  <polygon points="14.5,18 13.8,21 15.2,21" fill="#ffffff" opacity="0.95"/>
+  <polygon points="17.5,18 16.8,21 18.2,21" fill="#ffffff" opacity="0.95"/>
+  <!-- diamantes nos vértices do hex -->
+  <polygon points="16,3.5 17,5 16,6.5 15,5" fill="#a855f7"/>
+  <polygon points="27,9.5 28.2,11 27,12.5 25.8,11" fill="#a855f7"/>
+  <polygon points="27,22.5 28.2,24 27,25.5 25.8,24" fill="#a855f7"/>
+  <polygon points="16,29 17,30.5 16,32 15,30.5" fill="#a855f7"/>
+  <polygon points="5,22.5 6.2,24 5,25.5 3.8,24" fill="#a855f7"/>
+  <polygon points="5,9.5 6.2,11 5,12.5 3.8,11" fill="#a855f7"/>
+</svg>
